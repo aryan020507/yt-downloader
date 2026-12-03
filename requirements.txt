@@ -1,0 +1,4 @@
+Python = 3.11 or newer,
+Deno =  2.3.0 or newer,
+yt-dlp[default,curl-cffi],
+FFmpeg & FFprobe

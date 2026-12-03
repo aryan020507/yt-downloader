@@ -1,0 +1,63 @@
+## 01. **Windows (10/11)**
+
+# Open PowerShell or Command Prompt as Administrator and run:
+
+# 1. Install Python (if not already installed)
+winget install Python.Python.3.12
+
+# 2. Install FFmpeg
+winget install Gyan.FFmpeg
+
+# 3. Install Deno
+winget install DenoLand.Deno
+
+# 4. Restart your terminal, then install the Python library
+pip install -U "yt-dlp[default,curl-cffi]"
+
+
+## 02. **macOS**
+
+# Open Terminal and run:
+
+# 1. Install Python, FFmpeg, and Deno
+brew install python ffmpeg deno
+
+# 2. Install the Python library (inside a virtual environment or with --user)
+pip3 install -U "yt-dlp[default,curl-cffi]"
+
+
+## 03. **Linux (Fedora/RHEL)**
+
+# Open Terminal and run:
+
+# 1. Enable RPM Fusion & install FFmpeg
+sudo dnf install -y \
+  https://rpmfusion.org(rpm -E %fedora).noarch.rpm \
+  https://rpmfusion.org(rpm -E %fedora).noarch.rpm
+sudo dnf install -y ffmpeg
+
+# 2. Install Deno
+curl -fsSL https://deno.land | sh
+echo 'export DENO_INSTALL="$HOME/.deno"' >> ~/.bashrc
+echo 'export PATH="$DENO_INSTALL/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+
+# 3. Install the Python library
+pip install -U "yt-dlp[default,curl-cffi]"
+
+
+## 04. **Linux (Ubuntu / Debian / Mint)**
+
+# Open Terminal and run:
+
+# 1. Install Python, pip, venv, curl, and FFmpeg
+sudo apt update && sudo apt install -y python3 python3-pip python3-venv curl unzip ffmpeg
+
+# 2. Install Deno
+curl -fsSL https://deno.land | sh
+echo 'export DENO_INSTALL="$HOME/.deno"' >> ~/.bashrc
+echo 'export PATH="$DENO_INSTALL/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+
+# 3. Install the Python library
+pip install -U "yt-dlp[default,curl-cffi]"
