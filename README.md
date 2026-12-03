@@ -1,4 +1,4 @@
-# YT-Downloader
+# YT-Downloader CLI
 
 # YouTube Video & Playlist Downloader
 
